@@ -24,6 +24,14 @@ There is no build step. Serve the folder with any static server:
 python3 -m http.server 8000
 ```
 
+## Publish changes
+
+GitHub Pages serves the `gh-pages` branch. After committing to `main`:
+
+```bash
+git push origin main main:gh-pages
+```
+
 ## Code
 
 | File | What it holds |
