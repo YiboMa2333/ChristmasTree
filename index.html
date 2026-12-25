@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Merry Christmas</title>
+<meta name="description" content="An interactive 3D Christmas tree. Ring the baubles, open the presents, light the star.">
+<meta name="theme-color" content="#07121f">
+<meta property="og:title" content="Merry Christmas">
+<meta property="og:description" content="An interactive 3D Christmas tree. Ring the baubles, open the presents, light the star.">
+<meta property="og:image" content="https://yiboma2333.github.io/ChristmasTree/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 5l9 12h-5l7 9H5l7-9H7z' fill='%23136b48'/><path d='M14 26h4v5h-4z' fill='%235a3a24'/><circle cx='16' cy='5' r='3' fill='%23ffc34d'/></svg>">
+<link rel="preload" href="fonts/grenze-gotisch-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.min.js" } }</script>
+<script type="module" src="src/main.js"></script>
+</head>
+<body>
+<canvas id="scene" role="img" aria-label="A decorated Christmas tree in a snowy clearing at night, with presents, a toy train and a snowman"></canvas>
+<header>
+  <h1>Merry Christmas</h1>
+  <p id="hint">Tap a bauble, a present or the star</p>
+</header>
+<div class="controls" role="group" aria-label="Scene controls">
+  <div class="modes" role="group" aria-label="Light colours">
+    <button data-mode="0" aria-pressed="true" aria-label="Candlelight" title="Candlelight"></button>
+    <button data-mode="1" aria-pressed="false" aria-label="Carnival" title="Carnival"></button>
+    <button data-mode="2" aria-pressed="false" aria-label="Candy cane" title="Candy cane"></button>
+    <button data-mode="3" aria-pressed="false" aria-label="Aurora" title="Aurora"></button>
+    <span id="mode-name" aria-live="polite">Candlelight</span>
+  </div>
+  <div class="actions">
+    <button id="music" aria-pressed="false">Carols</button>
+    <button id="fireworks">Fireworks</button>
+    <button id="relight">Relight</button>
+  </div>
+</div>
+<p class="fallback">This tree needs WebGL 2, which your browser has turned off or doesn’t support. Try a current version of Chrome, Firefox, Edge or Safari.</p>
+<noscript><p class="fallback" style="display:block">Turn on JavaScript to see the tree.</p></noscript>
+</body>
+</html>
